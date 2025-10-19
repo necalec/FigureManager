@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>ControlPanel.qml</file>
+        <file>Scene3DView.qml</file>
+        <file>ShapeDialog.qml</file>
+        <file>EditShapeDialog.qml</file>
+    </qresource>
+</RCC>
